@@ -1,1 +1,1 @@
-# tiny-wakeuo-drama
+# tiny-wakeup-drama
